@@ -1,0 +1,3 @@
+Setup and enable Omise WooCommerce extension to start accepting payments through Omise payment gateway. This document will walk you through the steps in setting up Omise-WooCommerce and how to enable the extension.
+
+...
