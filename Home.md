@@ -8,8 +8,8 @@ This document will walk you through the steps in integrating Omise plugin into y
 
 #### User Guide
 
-- [Installation Instruction]()
-- [Setup Omise-Magento Plugin]()
+- [Installation Instruction](https://github.com/omise/omise-woocommerce/wiki/Installation-Instruction)
+- [Setup Omise-WooCommerce Plugin](https://github.com/omise/omise-woocommerce/wiki/Setup-Omise-WooCommerce-Plugin)
 
 #### Contribution
 
