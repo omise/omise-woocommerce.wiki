@@ -10,6 +10,13 @@ This document will walk you through the steps in integrating Omise plugin into y
 
 - [Installation Instruction](https://github.com/omise/omise-woocommerce/wiki/Installation-Instruction)
 - [Setup Omise-WooCommerce Plugin](https://github.com/omise/omise-woocommerce/wiki/Setup-Omise-WooCommerce-Plugin)
+- Make a charge with credit card payment method
+- Manual capture
+- Refund an order
+- Make a charge with 3-D Secure payment
+- Make a charge with Internet Banking payment method
+- Make a charge with Alipay payment method
+- How to diagnose a payment issue that may occur when using Omise payment gateway
 
 #### Contribution
 
